@@ -47,7 +47,6 @@ Each workshop exercise, as a skill you can use on your own work after class. It 
 | **Meeting notes → recap** (`meeting-notes-recap`) | Rough meeting notes into a one-minute recap, an action table, a short email to each owner, and the questions to ask the team. | [meeting-notes-recap.zip](downloads/meeting-notes-recap.zip) |
 | **Your files → a quote** (`quote-from-notes`) | Call notes and a price list into a quote you could send. Anything not on the price list is flagged for you to price. | [quote-from-notes.zip](downloads/quote-from-notes.zip) |
 | **Email thread → next steps** (`email-thread-catchup`) | A long email thread into where things stand, who promised what, your reply-all and a calendar hold. | [email-thread-catchup.zip](downloads/email-thread-catchup.zip) |
-| **Whiteboard or paper → action plan** (`whiteboard-to-plan`) | A photo of a whiteboard, notebook page or sticky notes into a plan you can print. It reads it back to you first. | [whiteboard-to-plan.zip](downloads/whiteboard-to-plan.zip) |
 | **Spreadsheet → what's up and down** (`spreadsheet-update`) | A jobs or sales spreadsheet into totals, a chart, three takeaways and a short update email. | [spreadsheet-update.zip](downloads/spreadsheet-update.zip) |
 | **Process → checklist** (`process-checklist`) | Asks you how you do a routine task, then writes a one-page checklist someone else can follow. | [process-checklist.zip](downloads/process-checklist.zip) |
 | **Angry customer → calm reply** (`calm-customer-reply`) | An upset customer message into a calm reply that owns what went wrong and promises nothing you can't keep. | [calm-customer-reply.zip](downloads/calm-customer-reply.zip) |
@@ -80,12 +79,6 @@ Add a skill to my Claude. Open https://raw.githubusercontent.com/drakescifers-dr
 
 ```
 Add a skill to my Claude. Open https://raw.githubusercontent.com/drakescifers-droid/superalloy-workshop-skills/main/skills/email-thread-catchup/SKILL.md and make it into a skill file exactly as written, without changing anything. Then tell me in one line how to save it to my skills. Don't run the skill.
-```
-
-**Whiteboard or paper → action plan**
-
-```
-Add a skill to my Claude. Open https://raw.githubusercontent.com/drakescifers-droid/superalloy-workshop-skills/main/skills/whiteboard-to-plan/SKILL.md and make it into a skill file exactly as written, without changing anything. Then tell me in one line how to save it to my skills. Don't run the skill.
 ```
 
 **Spreadsheet → what's up and down**
@@ -131,7 +124,7 @@ Add a skill to my Claude. Open https://raw.githubusercontent.com/drakescifers-dr
 ```
 
 **Using ChatGPT or Grok?** They don't have a Save button for skills. Open the skill's `SKILL.md` in the `skills` folder, copy all of it, paste it into a new chat, and add "Follow these instructions."
-### Option 2: Add all 11 at once
+### Option 2: Add all 10 at once
 
 1. In Claude, open **Customize**, then **Plugins**.
 2. Click **Add**, then **Add marketplace**, then **Add from a repository**.
@@ -144,7 +137,7 @@ Skills need code execution ("Create and edit files") turned on in Claude's setti
 
 ### Option 3: Claude Code
 
-All 11 at once:
+All 10 at once:
 
 ```
 /plugin marketplace add drakescifers-droid/superalloy-workshop-skills
@@ -155,11 +148,9 @@ Or one at a time: `/plugin install SKILL-NAME@superalloy-workshop-skills`.
 
 ### No material handy? Use a sample
 
-Most skills have a short made-up sample inside. Just say "use the sample." For the photo and spreadsheet skills, download one of these and upload it into the chat:
+Most skills have a short made-up sample inside. Just say "use the sample." For the spreadsheet skill, download this and upload it into the chat:
 
-1. [Whiteboard photo](samples/whiteboard.png)
-2. [Notebook page photo](samples/paper-notes.png)
-3. [Jobs spreadsheet, 3 months](samples/jobs-3-months.csv)
+- [Jobs spreadsheet, 3 months](samples/jobs-3-months.csv)
 
 Everything in the samples is made up.
 
@@ -171,6 +162,6 @@ Everything in the samples is made up.
 |---|---|
 | `skills/` | One folder per skill, each with its `SKILL.md` |
 | `downloads/` | A ready-to-upload zip for each skill |
-| `samples/` | Made-up practice files for the photo and spreadsheet skills |
+| `samples/` | Made-up practice files for the spreadsheet skill |
 | `.claude-plugin/` | The list Claude Code reads for Option 3 |
 | `scripts/` | The script that rebuilds the zips |

@@ -19,14 +19,13 @@
     },
     {
       "name": "workshop-exercises",
-      "description": "All 11 workshop exercise skills in one install",
+      "description": "All 10 workshop exercise skills in one install",
       "source": "./",
       "strict": false,
       "skills": [
         "./skills/meeting-notes-recap",
         "./skills/quote-from-notes",
         "./skills/email-thread-catchup",
-        "./skills/whiteboard-to-plan",
         "./skills/spreadsheet-update",
         "./skills/process-checklist",
         "./skills/calm-customer-reply",
@@ -61,15 +60,6 @@
       "strict": false,
       "skills": [
         "./skills/email-thread-catchup"
-      ]
-    },
-    {
-      "name": "whiteboard-to-plan",
-      "description": "A photo of a whiteboard or handwritten page into a printable plan",
-      "source": "./",
-      "strict": false,
-      "skills": [
-        "./skills/whiteboard-to-plan"
       ]
     },
     {
