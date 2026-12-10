@@ -1,0 +1,21 @@
+{
+  "name": "superalloy-workshop-skills",
+  "owner": {
+    "name": "SuperAlloy"
+  },
+  "metadata": {
+    "description": "Skills for SuperAlloy AI workshops",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "custom-instructions-builder",
+      "description": "A 10-minute interview that writes your personal Claude custom instructions",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/custom-instructions-builder"
+      ]
+    }
+  ]
+}
