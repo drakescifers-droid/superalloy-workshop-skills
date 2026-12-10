@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "Skills for SuperAlloy AI workshops",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
@@ -15,6 +15,124 @@
       "strict": false,
       "skills": [
         "./skills/custom-instructions-builder"
+      ]
+    },
+    {
+      "name": "workshop-exercises",
+      "description": "All 11 workshop exercise skills in one install",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/meeting-notes-recap",
+        "./skills/quote-from-notes",
+        "./skills/email-thread-catchup",
+        "./skills/whiteboard-to-plan",
+        "./skills/spreadsheet-update",
+        "./skills/process-checklist",
+        "./skills/calm-customer-reply",
+        "./skills/one-page-flyer",
+        "./skills/job-post-builder",
+        "./skills/brain-dump-week-plan",
+        "./skills/scheduling-thread-plan"
+      ]
+    },
+    {
+      "name": "meeting-notes-recap",
+      "description": "Rough meeting notes into a recap, action table, owner emails and open questions",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/meeting-notes-recap"
+      ]
+    },
+    {
+      "name": "quote-from-notes",
+      "description": "Call notes and a price list into a quote you could send",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/quote-from-notes"
+      ]
+    },
+    {
+      "name": "email-thread-catchup",
+      "description": "A messy email thread into where things stand, who promised what, and your reply",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/email-thread-catchup"
+      ]
+    },
+    {
+      "name": "whiteboard-to-plan",
+      "description": "A photo of a whiteboard or handwritten page into a printable plan",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/whiteboard-to-plan"
+      ]
+    },
+    {
+      "name": "spreadsheet-update",
+      "description": "A jobs or sales spreadsheet into totals, a chart, takeaways and an update email",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/spreadsheet-update"
+      ]
+    },
+    {
+      "name": "process-checklist",
+      "description": "A process in your head into a checklist someone else can follow",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/process-checklist"
+      ]
+    },
+    {
+      "name": "calm-customer-reply",
+      "description": "An upset customer message into a calm reply",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/calm-customer-reply"
+      ]
+    },
+    {
+      "name": "one-page-flyer",
+      "description": "A dry spec sheet into a one-page flyer",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/one-page-flyer"
+      ]
+    },
+    {
+      "name": "job-post-builder",
+      "description": "An old job description into a job post, interview questions and a scorecard",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/job-post-builder"
+      ]
+    },
+    {
+      "name": "brain-dump-week-plan",
+      "description": "A brain dump into this week vs. not now, and a one-screen week plan",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/brain-dump-week-plan"
+      ]
+    },
+    {
+      "name": "scheduling-thread-plan",
+      "description": "A scheduling thread into a locked-in time and a calendar event",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/scheduling-thread-plan"
       ]
     }
   ]
