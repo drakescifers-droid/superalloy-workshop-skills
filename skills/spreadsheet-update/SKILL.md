@@ -9,13 +9,15 @@ Read a person's spreadsheet of jobs or sales and turn it into totals, a chart, t
 
 ## Start
 
-Ask for the spreadsheet and at most 2 quick questions, all in ONE message:
+This skill comes with two files in its `assets` folder:
+- `assets/practice-page.html`: a practice page that shows the rounds and what to check in each.
+- `assets/jobs-3-months.csv`: a practice spreadsheet.
 
-- Please upload the spreadsheet (Excel or CSV), or connect it from Google Drive if you can. A photo of a printout also works.
-- What is your role and what kind of business is it? (Examples: "Owner of a 6-person HVAC company", "Office manager at a print shop", "Sales lead at a machine shop")
-- Who will read the result? (Examples: "me", "my boss", "the weekly team meeting")
-
-If they have no spreadsheet handy, offer the sample below.
+1. First, show the practice page. Read `assets/practice-page.html` and show it to the person as an HTML page they can see next to the chat (an artifact), exactly as written. If you can't show HTML pages, skip this step and don't mention it.
+2. In the same message, ask for the spreadsheet and at most 2 quick questions:
+   - Upload your spreadsheet (Excel or CSV), or connect it from Google Drive if you can. A photo of a printout also works. To practice, just say "use the sample."
+   - What is your role and what kind of business is it? (Examples: "Owner of a 6-person HVAC company", "Office manager at a print shop")
+   - Who will read the result? (Examples: "me", "my boss", "the weekly team meeting")
 
 ## Rounds
 
@@ -62,8 +64,6 @@ Finish with one line: "Next time, upload the new month and ask: what changed sin
 
 ## Sample (only if they ask for one)
 
-Skip the Start questions and use the role given here. Tell them to download https://github.com/drakescifers-droid/superalloy-workshop-skills/raw/main/samples/jobs-3-months.csv and upload it into the chat.
+Open `assets/jobs-3-months.csv` from this skill's folder yourself. Never ask the person to download or upload it. Skip the Start questions and use this role: owner of a small HVAC company, and the update is for the weekly team meeting.
 
-Role: owner of a small HVAC company, and the update is for the weekly team meeting.
-
-The file has about 100 rows of made-up jobs from July to September, with a few messy rows on purpose. The columns are date, customer type, job type, amount, hours.
+The file has 104 rows of made-up jobs from July to September, with 4 messy rows on purpose (a blank amount, an amount typed as "$1,200", a repeated row, and the date 2026-09-31). The columns are date, customer type, job type, amount, hours. Start at Round 1 as usual, and treat the file like any spreadsheet they gave you.
