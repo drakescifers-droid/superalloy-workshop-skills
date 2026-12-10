@@ -56,32 +56,91 @@ Each workshop exercise, as a skill you can use on your own work after class. It 
 | **Brain dump → week plan** (`brain-dump-week-plan`) | Everything on your mind into this week vs. not now, and a one-screen plan for the week. | [brain-dump-week-plan.zip](downloads/brain-dump-week-plan.zip) |
 | **Scheduling thread → locked-in plan** (`scheduling-thread-plan`) | A back-and-forth about meeting times into the best time, the message to send, and the calendar details. | [scheduling-thread-plan.zip](downloads/scheduling-thread-plan.zip) |
 
-### Option 1: Run one now (no install)
+### Option 1: Add one to your Claude with a prompt (easiest)
 
-Open a new chat in Claude and paste this, with the skill name from the table in place of `SKILL-NAME`:
+1. Copy the prompt for the skill you want, below.
+2. Paste it into a new chat in Claude and send it.
+3. A card shows up with the skill in it. Click **Save**. That's it. Next time, just ask Claude for that kind of help and it uses the skill.
+
+If Claude says it can't open the link, turn on web search (the tools menu in the chat box) and try again.
+
+**Meeting notes → recap**
 
 ```
-Read https://raw.githubusercontent.com/drakescifers-droid/superalloy-workshop-skills/main/skills/SKILL-NAME/SKILL.md and follow those instructions.
+Add a skill to my Claude. Open https://raw.githubusercontent.com/drakescifers-droid/superalloy-workshop-skills/main/skills/meeting-notes-recap/SKILL.md and make it into a skill file exactly as written, without changing anything. Then tell me in one line how to save it to my skills. Don't run the skill.
 ```
 
-For example, for the whiteboard skill:
+**Your files → a quote**
 
 ```
-Read https://raw.githubusercontent.com/drakescifers-droid/superalloy-workshop-skills/main/skills/whiteboard-to-plan/SKILL.md and follow those instructions.
+Add a skill to my Claude. Open https://raw.githubusercontent.com/drakescifers-droid/superalloy-workshop-skills/main/skills/quote-from-notes/SKILL.md and make it into a skill file exactly as written, without changing anything. Then tell me in one line how to save it to my skills. Don't run the skill.
 ```
 
-If Claude says it can't open the link, turn on web search in Claude (the tools menu in the chat box) and try again.
+**Email thread → next steps**
 
-**Using ChatGPT or Grok?** The same prompt works if web search is on. If not, open the skill's `SKILL.md` in the `skills` folder, copy all of it, paste it into a new chat, and add "Follow these instructions."
+```
+Add a skill to my Claude. Open https://raw.githubusercontent.com/drakescifers-droid/superalloy-workshop-skills/main/skills/email-thread-catchup/SKILL.md and make it into a skill file exactly as written, without changing anything. Then tell me in one line how to save it to my skills. Don't run the skill.
+```
 
-### Option 2: Keep them in your Claude
+**Whiteboard or paper → action plan**
 
-1. Download the zip for the skill you want from the table. To get all of them at once, click the green **Code** button at the top of this page, then **Download ZIP**, and open the `downloads` folder inside it.
-2. In Claude, go to **Customize > Skills**.
-3. Click **+**, then **Create skill**, then **Upload a skill**, and choose the zip. Do this once per skill.
-4. Start a chat and say what you need, like "Turn these meeting notes into a recap."
+```
+Add a skill to my Claude. Open https://raw.githubusercontent.com/drakescifers-droid/superalloy-workshop-skills/main/skills/whiteboard-to-plan/SKILL.md and make it into a skill file exactly as written, without changing anything. Then tell me in one line how to save it to my skills. Don't run the skill.
+```
 
-Skills need code execution turned on in Claude's settings.
+**Spreadsheet → what's up and down**
+
+```
+Add a skill to my Claude. Open https://raw.githubusercontent.com/drakescifers-droid/superalloy-workshop-skills/main/skills/spreadsheet-update/SKILL.md and make it into a skill file exactly as written, without changing anything. Then tell me in one line how to save it to my skills. Don't run the skill.
+```
+
+**Process → checklist**
+
+```
+Add a skill to my Claude. Open https://raw.githubusercontent.com/drakescifers-droid/superalloy-workshop-skills/main/skills/process-checklist/SKILL.md and make it into a skill file exactly as written, without changing anything. Then tell me in one line how to save it to my skills. Don't run the skill.
+```
+
+**Angry customer → calm reply**
+
+```
+Add a skill to my Claude. Open https://raw.githubusercontent.com/drakescifers-droid/superalloy-workshop-skills/main/skills/calm-customer-reply/SKILL.md and make it into a skill file exactly as written, without changing anything. Then tell me in one line how to save it to my skills. Don't run the skill.
+```
+
+**Spec sheet → one-page flyer**
+
+```
+Add a skill to my Claude. Open https://raw.githubusercontent.com/drakescifers-droid/superalloy-workshop-skills/main/skills/one-page-flyer/SKILL.md and make it into a skill file exactly as written, without changing anything. Then tell me in one line how to save it to my skills. Don't run the skill.
+```
+
+**Old job description → job post**
+
+```
+Add a skill to my Claude. Open https://raw.githubusercontent.com/drakescifers-droid/superalloy-workshop-skills/main/skills/job-post-builder/SKILL.md and make it into a skill file exactly as written, without changing anything. Then tell me in one line how to save it to my skills. Don't run the skill.
+```
+
+**Brain dump → week plan**
+
+```
+Add a skill to my Claude. Open https://raw.githubusercontent.com/drakescifers-droid/superalloy-workshop-skills/main/skills/brain-dump-week-plan/SKILL.md and make it into a skill file exactly as written, without changing anything. Then tell me in one line how to save it to my skills. Don't run the skill.
+```
+
+**Scheduling thread → locked-in plan**
+
+```
+Add a skill to my Claude. Open https://raw.githubusercontent.com/drakescifers-droid/superalloy-workshop-skills/main/skills/scheduling-thread-plan/SKILL.md and make it into a skill file exactly as written, without changing anything. Then tell me in one line how to save it to my skills. Don't run the skill.
+```
+
+**Using ChatGPT or Grok?** They don't have a Save button for skills. Open the skill's `SKILL.md` in the `skills` folder, copy all of it, paste it into a new chat, and add "Follow these instructions."
+### Option 2: Add all 11 at once
+
+1. In Claude, open **Customize**, then **Plugins**.
+2. Click **Add**, then **Add marketplace**, then **Add from a repository**.
+3. Paste `drakescifers-droid/superalloy-workshop-skills` and add it.
+4. Click **Add** on **workshop-exercises**.
+
+Or upload the zips yourself: download the zip for a skill from the table (or click the green **Code** button, then **Download ZIP**, and open the `downloads` folder). In Claude, go to **Customize > Skills**, click **+**, then **Create skill**, then **Upload a skill**, and choose the zip.
+
+Skills need code execution ("Create and edit files") turned on in Claude's settings.
 
 ### Option 3: Claude Code
 
