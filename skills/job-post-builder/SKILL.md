@@ -9,13 +9,21 @@ Take an old job description that has grown over the years and turn it into a pos
 
 ## Start
 
+This skill comes with files in its `assets` folder:
+- `assets/practice-page.html`: a practice page that shows the rounds and what to check in each.
+- `assets/old-job-description.txt`: a practice old job description.
+- `assets/manager-two-lines.txt`: the manager's two lines on what the job is today.
+
+1. First, show the practice page. Read `assets/practice-page.html` and show it to the person as an HTML page they can see next to the chat (an artifact), exactly as written. If you can't show HTML pages, skip this step and don't mention it.
+2. In the same message, ask the questions below. Add one line: "To practice, just say 'use the sample.'"
+
 Ask for these in ONE message:
 
 - The old job description (paste it in or upload it).
 - Two lines from the manager on what the job really is today. For example: "Mostly scheduling and customer calls now. The dispatching and the parts ordering moved to other people."
 - The job title and the company type. For example: "5-person HVAC company" or "print shop with 12 staff".
 
-If they have no material handy, offer the sample below.
+If they say "use the sample", follow the Sample section.
 
 ## Rounds
 
@@ -67,14 +75,4 @@ Finish with one line: "Next, post it somewhere you can track replies, and score 
 
 ## Sample (only if they ask for one)
 
-Skip the Start questions and use the role given here. Tell them to treat the material as their own.
-
-Role: office manager at Dave's Plumbing, hiring for the front-desk job. Company type: small plumbing company.
-
-Old description, Dave's Plumbing:
-
-> Office Assistant / Dispatcher / Bookkeeper. Young, energetic self-starter, recent grad preferred. Must be a native English speaker. Answer phones, run the CRM (ServiceTrak), dispatch the trucks, do AR/AP, order parts from the supply house, do the WC audit paperwork, update the website. Must have QuickBooks 2012 and fax experience. Must be able to lift 50 lbs. 3 yrs exp. Reports to Tom or Maria. Other duties as assigned.
-
-Manager's two lines:
-
-> It's really a front-desk and scheduling job now. Bookkeeping goes to our accountant and Maria orders the parts. We use a phone app for dispatch.
+Open `assets/old-job-description.txt` and `assets/manager-two-lines.txt` from this skill's folder yourself. Never ask the person to download or upload them. Skip the Start questions and use this role: office manager at Dave's Plumbing, hiring for the front-desk job. Company type: small plumbing company. Start at Round 1 as usual.

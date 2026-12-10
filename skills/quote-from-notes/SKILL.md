@@ -9,13 +9,21 @@ Turn notes from a customer call, plus your price list, into a quote that is read
 
 ## Start
 
+This skill comes with files in its `assets` folder:
+- `assets/practice-page.html`: a practice page that shows the rounds and what to check in each.
+- `assets/price-list.csv`: a practice price list.
+- `assets/call-notes.txt`: practice notes from a customer call.
+
+1. First, show the practice page. Read `assets/practice-page.html` and show it to the person as an HTML page they can see next to the chat (an artifact), exactly as written. If you can't show HTML pages, skip this step and don't mention it.
+2. In the same message, ask the questions below. Add one line: "To practice, just say 'use the sample.'"
+
 Ask for the material and two quick things, all in ONE message:
 
 - Paste or upload your price list and your notes from the customer call. If you can connect Google Drive, you can point to the price sheet there instead.
 - Who is the customer, and what kind of work is this? For example: "Mrs. Alvarez, a furnace and duct job", "a landscaping quote for a small office", "a print order for a local gym".
 - What is your business name, and what should it say about payment or timing (if anything)? Skip this if you're not sure.
 
-If they have nothing handy, offer the sample at the bottom.
+If they say "use the sample", follow the Sample section.
 
 ## Rounds
 
@@ -57,28 +65,4 @@ Finish with one line: "Next time, add the items customers keep asking for to you
 
 ## Sample (only if they ask for one)
 
-Skip the Start questions and use the role given here. Tell them to treat the material as their own.
-
-Role: office manager at Dave's Plumbing. The customer is Mrs. Okafor.
-
-Price list:
-
-```
-Dave's Plumbing price list
-Service call (first hour)          $95
-Extra labor, per hour              $75
-Water heater, 40 gal, installed    $1,250
-Faucet replacement (customer supplies faucet)   $140
-Shutoff valve, replace             $85
-Drain cleaning, kitchen            $160
-```
-
-Call notes:
-
-```
-Call w/ Mrs. Okafor, Tues. Kitchen faucet dripping, wants it replaced, she bought
-the faucet already. Also 2 shutoff valves under the sink are stuck, replace both.
-Water heater is 14 yrs old, wants a 40 gal swapped in same week if possible.
-Asked about adding a water softener, no idea what that costs. Wants it all done
-Thursday. Pays by check.
-```
+Open `assets/price-list.csv` and `assets/call-notes.txt` from this skill's folder yourself. Never ask the person to download or upload them. Skip the Start questions and use this role: office manager at Dave's Plumbing. The customer is Mrs. Okafor. Start at Round 1 as usual, and treat the files like any material they gave you. The call notes include one request that is not on the price list (a water softener).

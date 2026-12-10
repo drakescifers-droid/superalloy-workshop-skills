@@ -9,13 +9,20 @@ Turn a dry spec sheet into a flyer a customer could read in half a minute and de
 
 ## Start
 
+This skill comes with files in its `assets` folder:
+- `assets/practice-page.html`: a practice page that shows the rounds and what to check in each.
+- `assets/spec-sheet.txt`: a practice spec sheet.
+
+1. First, show the practice page. Read `assets/practice-page.html` and show it to the person as an HTML page they can see next to the chat (an artifact), exactly as written. If you can't show HTML pages, skip this step and don't mention it.
+2. In the same message, ask the questions below. Add one line: "To practice, just say 'use the sample.'"
+
 Ask in ONE message:
 
 - Please paste or upload the spec (what it is, the options, the price, who it is for).
 - What is the product or service, and what company is it? And which type of customer is the flyer for? (Examples: "Annual furnace tune-up at Dave's Plumbing and Heating, for homeowners with older furnaces", "Rush business cards at Corner Print Shop, for office managers")
 - How do customers reach you, and what are your office hours for calls? Phone, web address, hours. If you skip this, I will leave a blank line for it.
 
-If they have no spec handy, offer the sample below.
+If they say "use the sample", follow the Sample section.
 
 ## Rounds
 
@@ -57,12 +64,4 @@ Finish with one line: "Hand the printed flyer to one real customer and ask what 
 
 ## Sample (only if they ask for one)
 
-Skip the Start questions and use the role given here. Tell them to treat the spec as their own.
-
-Role: office manager at Dave's Plumbing and Heating, making a flyer for homeowners with central air. Customers call 555-0142; office hours for calls are not given, so leave [office hours] blank.
-
-> **Spring AC Tune-Up, Dave's Plumbing and Heating**
-> Technician visit for central air systems. Includes coil check, refrigerant level check, filter swap, thermostat test and drain line flush. Visit takes about 60 minutes. Visits Monday to Friday, 8 to 4.
-> Options: Basic tune-up, $129. Tune-up plus duct inspection, $189. Add-on: whole-house filter upgrade, $45 extra.
-> For: homeowners with central air, systems 5 years old or older. Not for window units or heat pumps.
-> Book by phone: 555-0142.
+Open `assets/spec-sheet.txt` from this skill's folder yourself. Never ask the person to download or upload it. Skip the Start questions and use this role: office manager at Dave's Plumbing and Heating, making a flyer for homeowners with central air. Customers call 555-0142. Office hours for calls are not given, so leave [office hours] blank. Start at Round 1 as usual.
